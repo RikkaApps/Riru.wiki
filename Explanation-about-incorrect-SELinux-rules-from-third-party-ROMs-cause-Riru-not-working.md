@@ -15,7 +15,7 @@ The reason we don't try to bypass this "problem" is we hope the whole third-part
 
 大量的“Riru 无法正常工作”报告表明，某些第三方 ROM 具有不正确的 SELinux 规则（`allow init system_file:dir relabelfrom`）。**此规则在 AOSP 中不存在。**
 
-对于 Riru 来说，这将使 `zygote` 无法访问 Magisk 模块文件夹中的必要文件，因为文件夹被重新标记为 `adb_data_file`，但是 `zygote` 不允许访问 `adb_data_file`。
+对于 Riru 来说，这将使 `zygote` 无法访问 Magisk 模块文件夹中的必要文件，因为文件夹被重新标记为 `adb_data_file`，而 `zygote` 不被允许访问 `adb_data_file`。
 
 如果您的 ROM 有此类问题，我们建议：
 1. 向你的 ROM 的维护人员回报这个问题。
