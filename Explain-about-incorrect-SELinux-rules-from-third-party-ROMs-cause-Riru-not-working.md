@@ -4,7 +4,10 @@ There a lot "Riru not work" reports that show some third-party ROMs have incorre
 
 For Riru, this will make `zygote` not able to access necessary files from Magisk module folders since the folders are relabeled to `adb_data_file` but `zygote` is not allowed to access `adb_data_file`.
 
-If your ROM has such problems, our recommendation is to report this problem to your ROM maintainers. Or you can switch to other ROMs which does not have this problem, such as **official** LineageOS.
+If your ROM has such problems, our recommendation is:
+1. Report this problem to your ROM maintainers.
+2. Switch to other ROMs which does not have this problem, such as **official** LineageOS.
+3. Or stop using <del>low quality</del> third-party ROMs.
 
 #### Chinese
 
@@ -12,4 +15,7 @@ If your ROM has such problems, our recommendation is to report this problem to y
 
 对于 Riru 来说，这将使 `zygote` 无法访问 Magisk 模块文件夹中的必要文件，因为文件夹被重新标记为 `adb_data_file`，但是 `zygote` 不允许访问 `adb_data_file`。
 
-如果您的 ROM 有此类问题，我们的建议向你的 ROM 的维护人员回报这个问题。或者，您可以切换到其他无此问题的 ROM，例如**官方** LineageOS。
+如果您的 ROM 有此类问题，我们建议：
+1. 向你的 ROM 的维护人员回报这个问题。
+2. 切换到其他无此问题的 ROM，例如**官方** LineageOS。
+3. 或者停止使用<del>低质量的</del>第三方 ROM。
