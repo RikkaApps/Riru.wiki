@@ -1,6 +1,6 @@
 #### English
 
-There a lot "Riru not work" reports that show some third-party ROMs have incorrect SELinux rules (`allow init system_file:dir relabelfrom`). **This rule does not exist in AOSP.**
+There have been a lot of "Riru not work" reports that show some third-party ROMs have incorrect SELinux rules (`allow init system_file:dir relabelfrom`). **This rule does not exist in AOSP.**
 
 For Riru, this will make `zygote` not able to access necessary files from Magisk module folders since the folders are relabeled to `adb_data_file` but `zygote` is not allowed to access `adb_data_file`.
 
