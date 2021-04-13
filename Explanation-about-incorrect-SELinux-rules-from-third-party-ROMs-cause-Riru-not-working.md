@@ -1,6 +1,6 @@
 #### English
 
-There have been a lot of "Riru not work" reports that show some third-party ROMs have incorrect SELinux rules (`allow init system_file:dir relabelfrom`). **This rule does not exist in AOSP.**
+There have been a lot of "Riru not work" reports that show some third-party ROMs have incorrect SELinux rules (`allow init system_file:dir relabelfrom`). **This rule does not exist in AOSP.** (See https://cs.android.com/android/platform/superproject/+/android-11.0.0_r1:system/sepolicy/public/init.te;l=199;bpv=1;bpt=0, AOSP explicitly disallow init to relabel system_file)
 
 For Riru, this will make `zygote` not able to access necessary files from Magisk module folders since the folders are relabeled to `adb_data_file` but `zygote` is not allowed to access `adb_data_file`.
 
@@ -13,7 +13,7 @@ The reason we don't try to bypass this "problem" is we hope the whole third-part
 
 #### Chinese
 
-大量的“Riru 无法正常工作”报告表明，某些第三方 ROM 具有不正确的 SELinux 规则（`allow init system_file:dir relabelfrom`）。**此规则在 AOSP 中不存在。**
+大量的“Riru 无法正常工作”报告表明，某些第三方 ROM 具有不正确的 SELinux 规则（`allow init system_file:dir relabelfrom`）。**此规则在 AOSP 中不存在。**（参见 https://cs.android.com/android/platform/superproject/+/android-11.0.0_r1:system/sepolicy/public/init.te;l=199;bpv=1;bpt=0，AOSP 显式地禁止 init relabel system_file）
 
 对于 Riru 来说，这将使 `zygote` 无法访问 Magisk 模块文件夹中的必要文件，因为文件夹被重新标记为 `adb_data_file`，而 `zygote` 不被允许访问 `adb_data_file`。
 
